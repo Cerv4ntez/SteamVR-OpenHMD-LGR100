@@ -13,7 +13,7 @@ sources = [
 
 includes = include_directories(['./subprojects/openhmd/include', './subprojects/openvr'])
 
-openhmd_subproject = subproject('openhmd', default_options: ['default_library=static'])
+openhmd_subproject = subproject('openhmd', default_options: ['default_library=static', 'hidapi=hidraw'])
 openhmd_lib = openhmd_subproject.get_variable('openhmd_lib')
 
 deps = [
